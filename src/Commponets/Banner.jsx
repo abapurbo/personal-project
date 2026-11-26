@@ -30,7 +30,9 @@ export default function Banner() {
                 </h1>
                 <h2 className="text-2xl  md:text-3xl bitter-font  font-extrabold mt-1 bg-clip-text text-transparent bg-gradient-to-r from-purple-500 via-pink-500 to-indigo-500 drop-shadow-lg">
                     <Typewriter
-                        words={["Front-End Developer"]}
+                        words={["Front-End Developer"],[
+                            "Mern Stack Developer"],["React Developer"],["JavaScript Developer"
+                        ]}
                         loop={true}
                         cursor
                         cursorStyle="|"
