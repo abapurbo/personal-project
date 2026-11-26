@@ -35,6 +35,57 @@ export default function ProjectSwiper() {
         <SwiperSlide>
           <div className='bg-white'>
             <div>
+              <img src="https://i.ibb.co.com/VrMgQKK/Screenshot-2026-02-13-181833.png" alt="car-rental-plartform-home-image" />
+            </div>
+            <div className='p-4'>
+              <div className='flex justify-between items-center'>
+                <p className='text-xl text-black font-bold'>GarmentFlow</p>
+                <p className='bg-gray-200 px-2 py-1 shadow-2xl rounded-xs text-sm font-semibold'>Full-stack</p>
+              </div>
+              <div className='mt-3 space-y-3'>
+                <p>
+                  A full-stack MERN car rental platform connecting users with local car owners to browse, book, and manage rentals easily with real-time availability and secure authentication.
+                </p>
+                <div className='flex flex-wrap gap-2'>
+                  <button className='flex items-center gap-1 text-black bg-gray-200 px-2 py-1 shadow-2xl rounded-xs text-sm font-semibold'>
+                    <img className='w-5' src="https://i.ibb.co.com/qYgz5RVj/images-10-removebg-preview-1.png" alt="React-img" />
+                    React
+                  </button>
+                  <button className='flex items-center gap-1 text-black bg-gray-200 px-2 py-1 shadow-2xl rounded-xs text-sm font-semibold'>
+                    <img className='w-5' src="https://i.ibb.co.com/Csh60SY0/CIAZz2-CYc6-Kc-removebg-preview.png" alt="tailwind-img" />
+                    Tailwind CSS
+                  </button>
+                  <button className='flex items-center gap-1 text-black bg-gray-200 px-2 py-1 shadow-2xl rounded-xs text-sm font-semibold'>
+                    <img className='w-5' src="https://i.ibb.co/ZqRTS5Z/images-3-removebg-preview.png" alt="firebase-img" />
+                    Firebase
+                  </button>
+                  <button className='flex items-center gap-1 text-black bg-gray-200 px-2 py-1 shadow-2xl rounded-xs text-sm font-semibold'>
+                    <img className='w-5' src="https://i.ibb.co.com/Fb7LMB3S/images-2-removebg-preview.png" alt="firebase-img" />
+                    MongoDB
+                  </button>
+                  <button className='flex items-center gap-1 text-black bg-gray-200 px-2 py-1 shadow-2xl rounded-xs text-sm font-semibold'>
+                    <img className='w-5' src="https://i.ibb.co/HDhmgbqt/express-js.png" alt="firebase-img" />
+                    Express.js
+                  </button>
+                  <button className='flex items-center gap-1 text-black bg-gray-200 px-2 py-1 shadow-2xl rounded-xs text-sm font-semibold'>
+                    <img className='w-5' src="https://i.ibb.co.com/pBGBB0J2/nodejs-hex-removebg-preview.png" alt="firebase-img" />
+                    Node.js
+                  </button>
+
+                </div>
+                <div className='flex flex-wrap gap-3 md:justify-between items-center  mt-4'>
+                  <a href='https://car-rental-platform.pages.dev/' className='text-black font-semibold flex items-center gap-1 cursor-pointer hover:underline'><FaExternalLinkAlt />View Project</a>
+                  <a href='https://github.com/abapurbo/car-rental-platform-client' className='text-black font-semibold flex items-center gap-1 cursor-pointer hover:underline '><img className='w-4' src="https://i.ibb.co.com/5xwL5N66/images-8-removebg-preview.png" alt="github-img" />Git Client</a>
+                  <a href='https://github.com/abapurbo/car-rental-server' className='text-black font-semibold flex items-center gap-1 cursor-pointer hover:underline '><img className='w-4' src="https://i.ibb.co.com/5xwL5N66/images-8-removebg-preview.png" alt="github-img" />Git Server</a>
+                </div>
+
+              </div>
+            </div>
+          </div>
+        </SwiperSlide>
+        <SwiperSlide>
+          <div className='bg-white'>
+            <div>
               <img src="https://i.ibb.co.com/LDZmhPPY/Screenshot-2025-11-16-002012.png" alt="car-rental-plartform-home-image" />
             </div>
             <div className='p-4'>
